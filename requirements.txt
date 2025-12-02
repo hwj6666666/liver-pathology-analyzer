@@ -1,0 +1,7 @@
+py2neo==2021.2.4
+requests>=2.31.0
+openai>=1.0.0
+
+# Development dependencies
+black>=24.0.0
+
